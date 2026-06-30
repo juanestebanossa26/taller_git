@@ -82,6 +82,42 @@ const ciudades = [
       "02": "Museo del Oro",
       "03": "Barrio La Candelaria"
     }
+  },
+  {
+    nombre: "Santa Marta",
+    numeroHabitantes: 540000,
+    metrosSobreNivelMar: 6,
+    temperaturaPromedio: 28,
+    coordenadas: [11.2408, -74.1990],
+    sitiosDeInteres: {
+      "01": "Parque Nacional Natural Tayrona",
+      "02": "Quinta de San Pedro Alejandrino",
+      "03": "Bahía de Santa Marta"
+    }
+  },
+  {
+    nombre: "Pasto",
+    numeroHabitantes: 392000,
+    metrosSobreNivelMar: 2527,
+    temperaturaPromedio: 13,
+    coordenadas: [1.2136, -77.2811],
+    sitiosDeInteres: {
+      "01": "Santuario de Las Lajas",
+      "02": "Laguna de la Cocha",
+      "03": "Plaza de Nariño"
+    }
+  },
+  {
+    nombre: "Bucaramanga",
+    numeroHabitantes: 581000,
+    metrosSobreNivelMar: 959,
+    temperaturaPromedio: 23,
+    coordenadas: [7.1193, -73.1227],
+    sitiosDeInteres: {
+      "01": "Parque del Chicamocha (Panachi)",
+      "02": "Ecoparque Cerro del Santísimo",
+      "03": "Parque San Pío"
+    }
   }
   
 ];
