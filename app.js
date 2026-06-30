@@ -1,0 +1,79 @@
+const ciudades = [
+  {
+    nombre: "Cartago",
+    numeroHabitantes: 135000,
+    metrosSobreNivelMar: 917,
+    temperaturaPromedio: 25,
+    coordenadas: [4.7464, -75.9114],
+    sitiosDeInteres: {
+      "01": "Parque de la Isleta",
+      "02": "Casa del Virrey",
+      "03": "Catedral Nuestra Señora del Carmen"
+    }
+  },
+  {
+    nombre: "Pereira",
+    numeroHabitantes: 477000,
+    metrosSobreNivelMar: 1411,
+    temperaturaPromedio: 22,
+    coordenadas: [4.8133, -75.6961],
+    sitiosDeInteres: {
+      "01": "Bioparque Ukumarí",
+      "02": "Viaducto César Gaviria Trujillo",
+      "03": "Plaza de Bolívar"
+    }
+  },
+  {
+    nombre: "Cali",
+    numeroHabitantes: 2228000,
+    metrosSobreNivelMar: 1018,
+    temperaturaPromedio: 26,
+    coordenadas: [3.4516, -76.5320],
+    sitiosDeInteres: {
+      "01": "Zoológico de Cali",
+      "02": "Cristo Rey",
+      "03": "Barrio San Antonio"
+    }
+  },
+  {
+    nombre: "Manizales",
+    numeroHabitantes: 454000,
+    metrosSobreNivelMar: 2160,
+    temperaturaPromedio: 17,
+    coordenadas: [5.0689, -75.5174],
+    sitiosDeInteres: {
+      "01": "Catedral Basílica de Nuestra Señora del Rosario",
+      "02": "Recinto del Pensamiento",
+      "03": "Monumento a los Colonizadores"
+    }
+  },
+  {
+    nombre: "Armenia",
+    numeroHabitantes: 304000,
+    metrosSobreNivelMar: 1483,
+    temperaturaPromedio: 21,
+    coordenadas: [4.5339, -75.6811],
+    sitiosDeInteres: {
+      "01": "Parque de la Vida",
+      "02": "Museo del Oro Quimbaya",
+      "03": "Plaza de Bolívar"
+    }
+  }
+  
+];
+
+let informacion =document.querySelector('#informacion');
+
+ciudades.map(ciudad=>
+
+    informacion.innerHTML+=`<tr>
+   
+      <td>${ciudad.nombre}</td>
+      <td>${ciudad.numeroHabitantes}</td>
+      <td>${ciudad.metrosSobreNivelMar} m </td>
+      <td>${ciudad.temperaturaPromedio}°C</td>
+      <td>${ciudad.coordenadas.join(',')}</td>
+      <td>${Object.values(ciudad.sitiosDeInteres).join('-')}</td>
+    </tr>`
+
+)
