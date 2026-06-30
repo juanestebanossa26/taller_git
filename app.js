@@ -58,6 +58,30 @@ const ciudades = [
       "02": "Museo del Oro Quimbaya",
       "03": "Plaza de Bolívar"
     }
+  },
+  {
+    nombre: "Medellín",
+    numeroHabitantes: 2650000,
+    metrosSobreNivelMar: 1495,
+    temperaturaPromedio: 22,
+    coordenadas: [6.2442, -75.5812],
+    sitiosDeInteres: {
+      "01": "Parque Explora",
+      "02": "Jardín Botánico de Medellín",
+      "03": "Plaza Botero"
+    }
+  },
+  {
+    nombre: "Bogotá",
+    numeroHabitantes: 7900000,
+    metrosSobreNivelMar: 2625,
+    temperaturaPromedio: 14,
+    coordenadas: [4.7110, -74.0721],
+    sitiosDeInteres: {
+      "01": "Cerro de Monserrate",
+      "02": "Museo del Oro",
+      "03": "Barrio La Candelaria"
+    }
   }
   
 ];
